@@ -33,6 +33,7 @@ nav = [
     "user-guide/workspace.md",
     "user-guide/field-work.md",
     "user-guide/assistant.md",
+    "user-guide/limitations.md",
   ] },
   { "Comparison" = [
     "comparison/index.md",

@@ -42,6 +42,7 @@ pub const PAGES: &[Page] = pages![
     "user-guide/workspace.md",
     "user-guide/field-work.md",
     "user-guide/assistant.md",
+    "user-guide/limitations.md",
     "comparison/index.md",
     "comparison/geolibre.md",
     "comparison/qgis.md",
